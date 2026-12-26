@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="subtlehorror"
+version="1.0.0"
+displayName="Subtle Horror"
+description="Server-side psychological horror: cave torch chain reactions, midnight redstone zombie attacks, and eerie fishing catches."
+
+[[dependencies.subtlehorror]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.subtlehorror]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="SERVER"
